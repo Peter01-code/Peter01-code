@@ -1,4 +1,10 @@
 ## Hi there 👋
+I'm Peter, a kenyan software engineer and tech  enthusiast😎.
+
+I'm learning as I go⚙️.
+mostly working on front end and a little back end- pyhton and javascript.
+
+this is a fresh profile where I'll be documenting and uploading projects ill be building and working on as i go.
 
 <!--
 **Peter01-code/Peter01-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
